@@ -1,0 +1,292 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Beauty Parlour | Home
+{% endblock %}
+
+{% block content %}
+
+<!-- HERO SECTION -->
+
+<section class="hero-section" id="about">
+
+    <div class="container">
+
+        <div class="hero-content">
+
+            <h5>WELCOME TO LUMIÈRE</h5>
+
+            <h1>
+                Discover Your
+                <span>Natural Beauty</span>
+            </h1>
+
+            <p>
+                Experience premium beauty treatments,
+                professional care and relaxation.
+            </p>
+
+            <a href="{% url 'book_appointment' %}"
+               class="btn btn-pink btn-lg">
+
+                Book Your Slot
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SERVICES SECTION -->
+
+<section class="services-section" id="services">
+
+    <div class="container">
+
+        <div class="text-center section-title">
+
+            <h5>WHAT WE OFFER</h5>
+
+            <h2>Our Beauty Services</h2>
+
+            <p>
+                Choose the perfect treatment for yourself.
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            <!-- SERVICE 1 -->
+
+            <div class="col-md-4">
+
+                <div class="service-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=700"
+                        alt="Facial treatment"
+                    >
+
+                    <div class="service-content">
+
+                        <h3>Facial & Skin Care</h3>
+
+                        <p>
+                            Refresh your skin with our professional
+                            facial treatments.
+                        </p>
+
+                        <a href="{% url 'book_appointment' %}?service=Facial"
+                           class="btn btn-outline-pink">
+
+                            Book Now
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- SERVICE 2 -->
+
+            <div class="col-md-4">
+
+                <div class="service-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=700"
+                        alt="Hair styling"
+                    >
+
+                    <div class="service-content">
+
+                        <h3>Hair Styling</h3>
+
+                        <p>
+                            Professional haircuts, styling
+                            and hair care services.
+                        </p>
+
+                        <a href="{% url 'book_appointment' %}?service=Hair%20Styling"
+                           class="btn btn-outline-pink">
+
+                            Book Now
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- SERVICE 3 -->
+
+            <div class="col-md-4">
+
+                <div class="service-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=700"
+                        alt="Bridal makeup"
+                    >
+
+                    <div class="service-content">
+
+                        <h3>Bridal Makeup</h3>
+
+                        <p>
+                            Look beautiful and confident
+                            on your special day.
+                        </p>
+
+                        <a href="{% url 'book_appointment' %}?service=Bridal%20Makeup"
+                           class="btn btn-outline-pink">
+
+                            Book Now
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- SERVICE 4 -->
+
+            <div class="col-md-4">
+
+                <div class="service-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=700"
+                        alt="Manicure"
+                    >
+
+                    <div class="service-content">
+
+                        <h3>Manicure & Pedicure</h3>
+
+                        <p>
+                            Give your hands and feet
+                            the care they deserve.
+                        </p>
+
+                        <a href="{% url 'book_appointment' %}?service=Manicure"
+                           class="btn btn-outline-pink">
+
+                            Book Now
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- SERVICE 5 -->
+
+            <div class="col-md-4">
+
+                <div class="service-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=700"
+                        alt="Waxing and beauty care"
+                    >
+
+                    <div class="service-content">
+
+                        <h3>Waxing & Threading</h3>
+
+                        <p>
+                            Enjoy professional grooming
+                            and beauty care.
+                        </p>
+
+                        <a href="{% url 'book_appointment' %}?service=Waxing"
+                           class="btn btn-outline-pink">
+
+                            Book Now
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- SERVICE 6 -->
+
+            <div class="col-md-4">
+
+                <div class="service-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=700"
+                        alt="Body spa"
+                    >
+
+                    <div class="service-content">
+
+                        <h3>Body Spa</h3>
+
+                        <p>
+                            Relax and refresh yourself
+                            with our spa treatments.
+                        </p>
+
+                        <a href="{% url 'book_appointment' %}?service=Body%20Spa"
+                           class="btn btn-outline-pink">
+
+                            Book Now
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ABOUT SECTION -->
+
+<section class="about-section">
+
+    <div class="container text-center">
+
+        <h2>Beauty is about feeling confident.</h2>
+
+        <p>
+            At Elan, we believe everyone deserves
+            a little time for self-care.
+        </p>
+
+        <a href="{% url 'book_appointment' %}"
+           class="btn btn-pink">
+
+            Schedule Your Appointment
+
+        </a>
+
+    </div>
+
+</section>
+
+{% endblock %}
